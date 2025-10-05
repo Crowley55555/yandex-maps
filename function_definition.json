@@ -1,0 +1,30 @@
+{
+  "name": "dgis_geocoder",
+  "description": "Геокодирование и обратное геокодирование через 2GIS API",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "api_key": {
+        "type": "string",
+        "description": "API-ключ от 2GIS Developers Console"
+      },
+      "address": {
+        "type": "string",
+        "description": "Адрес для прямого геокодирования (например, 'Москва, Тверская 1')"
+      },
+      "lat": {
+        "type": "number",
+        "description": "Широта для обратного геокодирования"
+      },
+      "lon": {
+        "type": "number",
+        "description": "Долгота для обратного геокодирования"
+      },
+      "country_code": {
+        "type": "string",
+        "description": "Код страны для ограничения поиска (например, 'ru', 'kz'). Опционально."
+      }
+    },
+    "required": ["api_key"]
+  }
+}
