@@ -24,9 +24,11 @@
 
 ## 📤 Пример использования
 
+Ключ храните в переменной окружения `DGIS_API_KEY`, не в коде (шаблон — `.env.example`). `main.py` читает ключ оттуда.
+
 ```python
 result = dgis_geocoder({
-    "api_key": "ваш_ключ_здесь",
+    "api_key": "<DGIS_API_KEY>",
     "address": "Новосибирск, Красный проспект, 1"
 })
 print(result)
